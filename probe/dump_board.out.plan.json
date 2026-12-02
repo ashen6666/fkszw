@@ -1,0 +1,590 @@
+{
+  "game": "fkszw",
+  "solved": true,
+  "steps": 80,
+  "plan": [
+    {
+      "n": 78,
+      "hid": null,
+      "id": "2-9",
+      "type": 2,
+      "kind": "order"
+    },
+    {
+      "n": 79,
+      "hid": null,
+      "id": "2-4",
+      "type": 2,
+      "kind": "order"
+    },
+    {
+      "n": 66,
+      "hid": null,
+      "id": "11-2",
+      "type": 11,
+      "kind": "order"
+    },
+    {
+      "n": 31,
+      "hid": null,
+      "id": "11-4",
+      "type": 11,
+      "kind": "order"
+    },
+    {
+      "n": 32,
+      "hid": null,
+      "id": "11-5",
+      "type": 11,
+      "kind": "order"
+    },
+    {
+      "n": 33,
+      "hid": null,
+      "id": "11-3",
+      "type": 11,
+      "kind": "order"
+    },
+    {
+      "n": 76,
+      "hid": null,
+      "id": "2-1",
+      "type": 2,
+      "kind": "order"
+    },
+    {
+      "n": 77,
+      "hid": null,
+      "id": "2-3",
+      "type": 2,
+      "kind": "order"
+    },
+    {
+      "n": 75,
+      "hid": null,
+      "id": "2-1",
+      "type": 2,
+      "kind": "order"
+    },
+    {
+      "n": 56,
+      "hid": null,
+      "id": "11-1",
+      "type": 11,
+      "kind": "order"
+    },
+    {
+      "n": 68,
+      "hid": null,
+      "id": "30-3",
+      "type": 30,
+      "kind": "order"
+    },
+    {
+      "n": 70,
+      "hid": null,
+      "id": "30-5",
+      "type": 30,
+      "kind": "order"
+    },
+    {
+      "n": 43,
+      "hid": null,
+      "id": "11-7",
+      "type": 11,
+      "kind": "order"
+    },
+    {
+      "n": 69,
+      "hid": null,
+      "id": "30-4",
+      "type": 30,
+      "kind": "order"
+    },
+    {
+      "n": 72,
+      "hid": null,
+      "id": "30-6",
+      "type": 30,
+      "kind": "order"
+    },
+    {
+      "n": 46,
+      "hid": null,
+      "id": "3-1",
+      "type": 3,
+      "kind": "order"
+    },
+    {
+      "n": 44,
+      "hid": null,
+      "id": "3-3",
+      "type": 3,
+      "kind": "order"
+    },
+    {
+      "n": 73,
+      "hid": null,
+      "id": "30-1",
+      "type": 30,
+      "kind": "order"
+    },
+    {
+      "n": 71,
+      "hid": null,
+      "id": "30-2",
+      "type": 30,
+      "kind": "order"
+    },
+    {
+      "n": 45,
+      "hid": null,
+      "id": "3-5",
+      "type": 3,
+      "kind": "order"
+    },
+    {
+      "n": 37,
+      "hid": null,
+      "id": "24-14",
+      "type": 24,
+      "kind": "order"
+    },
+    {
+      "n": 42,
+      "hid": null,
+      "id": "24-5",
+      "type": 24,
+      "kind": "order"
+    },
+    {
+      "n": 62,
+      "hid": null,
+      "id": "24-3",
+      "type": 24,
+      "kind": "order"
+    },
+    {
+      "n": 48,
+      "hid": null,
+      "id": "3-7",
+      "type": 3,
+      "kind": "order"
+    },
+    {
+      "n": 49,
+      "hid": null,
+      "id": "24-11",
+      "type": 24,
+      "kind": "order"
+    },
+    {
+      "n": 47,
+      "hid": null,
+      "id": "3-6",
+      "type": 3,
+      "kind": "order"
+    },
+    {
+      "n": 50,
+      "hid": null,
+      "id": "14-4",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 55,
+      "hid": null,
+      "id": "14-2",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 5,
+      "hid": null,
+      "id": "14-3",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 7,
+      "hid": null,
+      "id": "14-3",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 4,
+      "hid": null,
+      "id": "14-2",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 8,
+      "hid": null,
+      "id": "14-2",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 67,
+      "hid": null,
+      "id": "18-1",
+      "type": 18,
+      "kind": "order"
+    },
+    {
+      "n": 64,
+      "hid": null,
+      "id": "18-3",
+      "type": 18,
+      "kind": "order"
+    },
+    {
+      "n": 63,
+      "hid": null,
+      "id": "18-2",
+      "type": 18,
+      "kind": "order"
+    },
+    {
+      "n": 65,
+      "hid": null,
+      "id": "18-4",
+      "type": 18,
+      "kind": "order"
+    },
+    {
+      "n": 38,
+      "hid": null,
+      "id": "24-1",
+      "type": 24,
+      "kind": "order"
+    },
+    {
+      "n": 61,
+      "hid": null,
+      "id": "21-3",
+      "type": 21,
+      "kind": "order"
+    },
+    {
+      "n": 36,
+      "hid": null,
+      "id": "26-5",
+      "type": 26,
+      "kind": "order"
+    },
+    {
+      "n": 34,
+      "hid": null,
+      "id": "26-1",
+      "type": 26,
+      "kind": "order"
+    },
+    {
+      "n": 35,
+      "hid": null,
+      "id": "26-7",
+      "type": 26,
+      "kind": "order"
+    },
+    {
+      "n": 58,
+      "hid": null,
+      "id": "21-4",
+      "type": 21,
+      "kind": "order"
+    },
+    {
+      "n": 74,
+      "hid": null,
+      "id": "26-3",
+      "type": 26,
+      "kind": "order"
+    },
+    {
+      "n": 60,
+      "hid": null,
+      "id": "21-3",
+      "type": 21,
+      "kind": "order"
+    },
+    {
+      "n": 59,
+      "hid": null,
+      "id": "21-4",
+      "type": 21,
+      "kind": "order"
+    },
+    {
+      "n": 26,
+      "hid": null,
+      "id": "28-6",
+      "type": 28,
+      "kind": "order"
+    },
+    {
+      "n": 23,
+      "hid": null,
+      "id": "28-7",
+      "type": 28,
+      "kind": "order"
+    },
+    {
+      "n": 29,
+      "hid": null,
+      "id": "12-3",
+      "type": 12,
+      "kind": "order"
+    },
+    {
+      "n": 24,
+      "hid": null,
+      "id": "28-5",
+      "type": 28,
+      "kind": "order"
+    },
+    {
+      "n": 30,
+      "hid": null,
+      "id": "12-4",
+      "type": 12,
+      "kind": "order"
+    },
+    {
+      "n": 22,
+      "hid": null,
+      "id": "28-2",
+      "type": 28,
+      "kind": "order"
+    },
+    {
+      "n": 25,
+      "hid": null,
+      "id": "28-3",
+      "type": 28,
+      "kind": "order"
+    },
+    {
+      "n": 27,
+      "hid": null,
+      "id": "12-2",
+      "type": 12,
+      "kind": "order"
+    },
+    {
+      "n": 28,
+      "hid": null,
+      "id": "12-4",
+      "type": 12,
+      "kind": "order"
+    },
+    {
+      "n": 19,
+      "hid": null,
+      "id": "106-5",
+      "type": 106,
+      "kind": "order"
+    },
+    {
+      "n": 17,
+      "hid": null,
+      "id": "106-3",
+      "type": 106,
+      "kind": "order"
+    },
+    {
+      "n": 21,
+      "hid": null,
+      "id": "28-4",
+      "type": 28,
+      "kind": "order"
+    },
+    {
+      "n": 14,
+      "hid": null,
+      "id": "101-1",
+      "type": 101,
+      "kind": "order"
+    },
+    {
+      "n": 15,
+      "hid": null,
+      "id": "101-2",
+      "type": 101,
+      "kind": "order"
+    },
+    {
+      "n": 16,
+      "hid": null,
+      "id": "101-2",
+      "type": 101,
+      "kind": "order"
+    },
+    {
+      "n": 18,
+      "hid": null,
+      "id": "106-6",
+      "type": 106,
+      "kind": "order"
+    },
+    {
+      "n": 53,
+      "hid": null,
+      "id": "106-7",
+      "type": 106,
+      "kind": "order"
+    },
+    {
+      "n": 13,
+      "hid": null,
+      "id": "101-5",
+      "type": 101,
+      "kind": "order"
+    },
+    {
+      "n": 41,
+      "hid": null,
+      "id": "101-1",
+      "type": 101,
+      "kind": "order"
+    },
+    {
+      "n": 10,
+      "hid": null,
+      "id": "105-4",
+      "type": 105,
+      "kind": "order"
+    },
+    {
+      "n": 20,
+      "hid": null,
+      "id": "106-4",
+      "type": 106,
+      "kind": "order"
+    },
+    {
+      "n": 11,
+      "hid": null,
+      "id": "105-1",
+      "type": 105,
+      "kind": "order"
+    },
+    {
+      "n": 57,
+      "hid": null,
+      "id": "14-4",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 52,
+      "hid": null,
+      "id": "14-2",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 51,
+      "hid": null,
+      "id": "14-3",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 6,
+      "hid": null,
+      "id": "14-4",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 54,
+      "hid": null,
+      "id": "14-3",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 9,
+      "hid": null,
+      "id": "14-4",
+      "type": 14,
+      "kind": "order"
+    },
+    {
+      "n": 1,
+      "hid": null,
+      "id": "107-2",
+      "type": 107,
+      "kind": "order"
+    },
+    {
+      "n": 2,
+      "hid": null,
+      "id": "107-3",
+      "type": 107,
+      "kind": "order"
+    },
+    {
+      "n": 12,
+      "hid": null,
+      "id": "105-3",
+      "type": 105,
+      "kind": "order"
+    },
+    {
+      "n": 3,
+      "hid": null,
+      "id": "107-4",
+      "type": 107,
+      "kind": "order"
+    },
+    {
+      "n": 0,
+      "hid": null,
+      "id": "107-1",
+      "type": 107,
+      "kind": "order"
+    },
+    {
+      "n": 40,
+      "hid": null,
+      "id": "105-2",
+      "type": 105,
+      "kind": "order"
+    },
+    {
+      "n": 39,
+      "hid": null,
+      "id": "107-6",
+      "type": 107,
+      "kind": "order"
+    }
+  ],
+  "config": {
+    "orderSlots": 2,
+    "bufferSlots": 4,
+    "openBufferSlots": 5,
+    "seed": 910000,
+    "itemCount": 80,
+    "coverEdges": 0,
+    "coverMode": "aabb"
+  },
+  "unlock": {
+    "label": "base",
+    "orderSlots": 2,
+    "bufferSlots": 4,
+    "needOrderAds": 0,
+    "needBufferAds": 0
+  },
+  "coverCalib": {
+    "ok": 0,
+    "bad": 0,
+    "unknown": 80
+  },
+  "nodes": 81,
+  "boardFile": "F:\\code\\wx-minigame-kit\\games\\fkszw\\probe\\dump_board.out.json"
+}
